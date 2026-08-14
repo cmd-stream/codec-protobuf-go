@@ -7,7 +7,7 @@ require (
 	github.com/cmd-stream/codec-go v0.0.0-20260507023155-19643e99e7ab
 	github.com/mus-format/common-go v0.0.0-20260324174526-3d8f1741b5a2
 	github.com/ymz-ncnk/assert v0.0.0-20260108210721-155bc9aa4282
-	google.golang.org/protobuf v1.36.11
+	google.golang.org/protobuf v1.36.12
 )
 
 require (
